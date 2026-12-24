@@ -64,7 +64,7 @@ The workflow is designed for immediate execution without repetitive configuratio
 
 🔒 **Proprietary Software Asset (All Rights Reserved)**: This repository serves as a functional and architectural showcase within the Professional Portfolio (https://antoniangeloflore.com — **note:** *video pitches are currently in Italian; both the portfolio portal and B2B technical delivery are available in English*). For operational security and NDA compliance, the source code and internal packaging are not publicly exposed.
 
-🤝 **Custom Automation & White-Label Licensing:** Available for custom deployment pipelines, Linux/VPS infrastructure automation, and asynchronous technical consulting (zero-call workflow). Connect via [antoniangeloflore.com](https://antoniangeloflore.com) or [LinkedIn](https://www.linkedin.com/in/antoniangelo-f-30003622/).
+🤝 **Open to Work (Full-Remote):** Available for Full-Time / EU Full-Remote Backend & Full-Stack Developer roles (Node.js, Express, MySQL, Redis, Linux). No public live demos are exposed; architecture walkthroughs are discussed during interviews. Technical English: fluent reading/writing (spoken interviews in Italian). Contact via [LinkedIn](https://www.linkedin.com/in/antoniangelo-f-30003622/) or [antoniangeloflore.com](https://antoniangeloflore.com).
 
 ---
 
@@ -131,4 +131,4 @@ Uno stack maturo e consolidato che garantisce stabilità nel tempo, prestazioni 
 
 🔒 **Asset Software Proprietario (Tutti i diritti riservati):** Questo repository ha finalità di presentazione funzionale per il Portfolio Professionale ([https://antoniangeloflore.com](https://antoniangeloflore.com)). Per ragioni di sicurezza operativa e accordi di riservatezza (NDA), il codice sorgente e le specifiche infrastrutturali non sono esposti pubblicamente.
 
-🤝 **Automazioni Custom & Licensing White-Label:** Disponibile per pipeline di deploy su misura, automazione infrastrutturale Linux/VPS e consulenze tecniche asincrone (zero call). Contatti su [antoniangeloflore.com](https://antoniangeloflore.com) o su [LinkedIn](https://www.linkedin.com/in/antoniangelo-f-30003622/).
+🤝 **Disponibile per inserimento Full-Remote:** Valuto ruoli Backend o Full-Stack Developer (stack Node.js, Express, MySQL, Redis, Linux), anche in Categoria Protetta L.68/99. Nessuna demo live pubblica: architettura e codice vengono illustrati in sede di colloquio. Contatti su [LinkedIn](https://www.linkedin.com/in/antoniangelo-f-30003622/) o tramite [antoniangeloflore.com](https://antoniangeloflore.com).
