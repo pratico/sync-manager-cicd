@@ -12,7 +12,19 @@
 
 Running **exclusively on the operator's local Linux workstation** (with zero agent overhead on remote servers), it aligns and updates software projects across **remote Linux VPS and Hosting environments in seconds with a single command**, permanently eliminating manual upload errors.
 
+## Multi-Target Architecture: Linux VPS & AWS EC2 (EN)
+
+`Sync-Manager` supports interactive **multi-server routing**, cleanly separating project catalogs, SSH authentication methods, and post-deploy hooks by target environment:
+
+| Target Environment | SSH Access | Sync Engine | Post-Deploy Hook |
+| :--- | :--- | :--- | :--- |
+| **Linux VPS (Production)** | Custom SSH port (`52222`) | Idempotent `rsync` with strict exclusions (`.env`, `node_modules`, uploads) | Zero-downtime `pm2 restart <app> --time` + local Git auto-versioning |
+| **AWS EC2 (`eu-north-1`)** | Key-based `.pem` on port `22` | Idempotent `rsync` with dedicated AWS project list | Conditional `docker compose up -d --build` (verified `.env` guard) + local Git auto-versioning |
+
 It is the ideal control plane for engineers and agencies managing a multi-project portfolio (SaaS platforms, internal dashboards, API connectors) who require a fast, repeatable, and fault-tolerant release workflow.
+
+---
+
 
 ## The Problem Solved
 
@@ -77,7 +89,18 @@ The workflow is designed for immediate execution without repetitive configuratio
 
 **Sync-Manager** è uno strumento di automazione pensato per sviluppatori, agenzie digitali e team operativi che gestiscono più applicazioni web in produzione. Operando **esclusivamente in locale** sulla workstation Linux dell'operatore, permette di aggiornare e allineare tutti i progetti software ospitati su **server VPS o piani Hosting remoti in pochi secondi e con un solo comando**, eliminando definitivamente gli errori manuali di caricamento.
 
+## Architettura Multi-Target: Linux VPS & AWS EC2 (IT)
+
+`Sync-Manager` integra un menu interattivo di **routing multi-server** che separa in modo netto elenco progetti, credenziali SSH e hook post-deploy per ciascun ambiente:
+
+| Ambiente Target | Accesso SSH | Motore Sync | Hook Post-Deploy |
+| :--- | :--- | :--- | :--- |
+| **Linux VPS (Produzione)** | Porta SSH custom (`52222`) | `rsync` idempotente con esclusioni rigorose (`.env`, `node_modules`, upload) | Reload zero-downtime `pm2 restart <app> --time` + versioning Git locale |
+| **AWS EC2 (`eu-north-1`)** | Chiave `.pem` su porta `22` | `rsync` idempotente con lista progetti AWS separata | `docker compose up -d --build` condizionato alla presenza di `.env` + versioning Git locale |
+
 È la soluzione ideale per chi gestisce un portafoglio di progetti (SaaS, dashboard, connettori) e ha bisogno di un flusso di rilascio rapido, ripetibile e a prova di errore umano.
+
+---
 
 ## Il Problema Risolto
 
